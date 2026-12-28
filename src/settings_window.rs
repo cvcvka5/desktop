@@ -2294,7 +2294,7 @@ fn auto_update_setting(own_downloads: bool) -> &'static SettingMeta {
         "settings-auto-update-detail",
         available = |_| {
             cfg!(target_os = "macos")
-                || (crate::update::enabled() && !crate::update::downloads_own())
+                || (!crate::update::downloads_own() && crate::update::enabled())
         },
     );
     let own_updates = setting!(
@@ -2302,7 +2302,7 @@ fn auto_update_setting(own_downloads: bool) -> &'static SettingMeta {
         "auto-update-github",
         "settings-auto-update",
         "settings-auto-update-detail-github",
-        available = |_| crate::update::enabled() && crate::update::downloads_own(),
+        available = |_| crate::update::downloads_own() && crate::update::enabled(),
     );
     if own_downloads { own_updates } else { updates }
 }

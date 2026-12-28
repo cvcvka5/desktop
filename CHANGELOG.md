@@ -29,6 +29,7 @@
 - A reply on its way shows the picture in your signature instead of an empty frame. Thanks, [corentinclichy](https://github.com/corentinclichy).
 - On IMAP accounts, the preview of an email in the list no longer runs into the sender's signature. Thanks, [kwinchester531](https://github.com/kwinchester531).
 - **Scam warnings show in the inbox before you open the email.** Mail already kept on your computer is checked in the background, so a suspicious one gets its shield in the list. Thanks, [kwinchester531](https://github.com/kwinchester531).
+- In the AppImage and the tarball on Linux, **Settings › General › Update automatically** says how they update: Nimbra downloads the new version from its releases on GitHub itself. Thanks, [cvcvka5](https://github.com/cvcvka5).
 
 ## [0.1.89] - 2026-12-28
 
